@@ -72,3 +72,4 @@ Below I perform the following steps at the command line:
          * [new branch]      3_working_with_legit -> 3_working_with_legit
         Branch 3_working_with_legit set up to track remote branch 3_working_with_legit from origin.
 
+![Open a pull request](https://goo.gl/photos/6Nfd89oGasXt42Qb9)
