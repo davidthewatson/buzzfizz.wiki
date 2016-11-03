@@ -4,7 +4,7 @@
 
 ## Legit Workflow
 
-Below I perform the following steps at the command line:
+I use legit to simplify my command-line workflow. You can accomplish the same workflow with github GUI or many other tools that abstract it a bit further. I'm providing this example only to get the discrete steps documented.
 
 0. Start from the repo's master branch
 
@@ -72,4 +72,9 @@ Below I perform the following steps at the command line:
          * [new branch]      3_working_with_legit -> 3_working_with_legit
         Branch 3_working_with_legit set up to track remote branch 3_working_with_legit from origin.
 
-![Open a pull request](https://goo.gl/photos/6Nfd89oGasXt42Qb9)
+At this point, we've completed the feature branch and we need to create a pull request and hand off to our reviewer(s). That process can be completed entirely on github. It can also be done via git, but that is beyond the scope of this document.
+
+0. First, we open a pull request
+![Open a pull request](https://lh3.googleusercontent.com/oXjoKJf6IZMoEl638F1miUZ6P97Y5tBE7Vh1Y7CuXZtIcN-v_Va9FLqZ8SgITLPG0x57lGJdwCE1qQWyIZ8At5ofBVO3SstoT4gQqKTIeAnAis2VRaqULHTfj1yNf9f4SjekFkJL_dOS5mC8t_RI0iF7Q9odzW4V72_1_eZxzI0pecvV_6Q_Cv2UNPLZ0R1YJFwNPfI_bbDRiMWCdHiWNFb5cWTAiQcJUjR8wN5N9fywqVTVmenMReCsMSo4NUPz1OU8CkvFrXSc3Lr67SZTRP4pbf66NhFxMuflyFJNcdyKGmNuDRFR0DTXemygnmRKPnObk-usqpy7ZIXNpOZtNMkaDHrFnkzyczQf7BeLjh7VWJKtfPDgPzdl7K3Q4EIGkbsESsn8d5DDTSt51w4G0vWWNMXe7NHuWvRJj8XnN1YWecB30OxZHQNeiobJvgTsb_n-hI1XTDIJQjZBhj3WOjs2ja0CXvLs9GoHFiM1xpE9g5baEDIvELvhTGiHLH7W6AS2otla4dvLxoGARsJSFb4PaY376AsJchxvkAZD4XAk4CnrqIox5-fhx-yQGKu7BuTw9P5MeG-NCkg4jg2PLDUWi1ZkzUQobbugCFycv-vfvmU9Rw=w1032-h723-no)
+0. Once created, the pull request looks like this:
+![](https://lh3.googleusercontent.com/mIHVQcHVOVaZ7nsPv1YAhnKXltVuQAtbfLvRPjki-Z2nEG45-PNr3TO9fJmWtmk4GuThbmJGSBctfxHz0gtLFr8TNgfiVbeE04ZnH2RNbvBgyp0Y3PNP4kEeq9h0RqOaB2AUY1BVidrFBEcixKZrPEERNyVfc-o33gHLG7ZR2tqRPX6-DA8LNYgQ4ybjkdEy9Rq0lKSDOZOJQcCTblWcR0CNqxT1hvo7X3B3of8s9qrQyf9ogtk-nY9ZYfBPR1GHE7w9lEOjsL5BBie_WBr6WPpGNN0_LXTbx7kxlqKPXsJsDbPsE1pmRi-vFYj57NTxN2u-m8Jb2bbkV77_WoBTjHw98gMeZRP4Rdy8BDLu96kFbMbHkHU96iwwJJVRSAvGJUMAh3US3AynS0-A-cjQjte2iZg6coIW-qSDYguu6pnwP_j0zk3V29apfLd9kIuEs1UITFrhDSr5piT8hnzCuBOe3YoO8qJhgEAcsQIoeqdQeQvhYsUMGkAXeJCzdAWcUeWIhNZTqGXY8xn1kd4H0rzvfmwBjZhDindc3GWaffUjrWLpNNiLVeiev32E7CGQUxz3E-oMh7RzHyxVgMY-VyT09S88VsH8Sg6fRZzelH9PGL2I1Q=w1041-h736-no)
