@@ -21,7 +21,7 @@ Below I perform the following steps at the command line:
         (buzzfizz) ✔ ~/Source/buzzfizz [master|✔]
         15:34 $ git sprout 3_working_with_legit
         Branching master to 3_working_with_legit.
-        (buzzfizz) ✔ ~/Source/buzzfizz [3_working_with_legit|✔]
+        (buzzfizz) ✔ ~/Source/buzzfizz [3_working_with_legit L|✔]
 0. Make the desired feature change
 
         15:35 $ vi README.md
