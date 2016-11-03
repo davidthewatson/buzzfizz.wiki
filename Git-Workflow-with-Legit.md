@@ -1,5 +1,3 @@
-# Git Workflow with Legit
-
 ## Legit
 
 [Legit](http://www.git-legit.org) is a lightweight python wrapper around git. See the website for some of what legit provides.
