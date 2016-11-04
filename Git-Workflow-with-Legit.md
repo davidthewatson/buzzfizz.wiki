@@ -1,6 +1,16 @@
 ## Legit
 
-[Legit](http://www.git-legit.org) is a lightweight python wrapper around git. See the website for some of what legit provides.
+[Legit](http://www.git-legit.org) is a lightweight python wrapper around git. See the website for some of what legit provides. The examples below use git with legit aliases added to the ~/.gitconfig:
+    [alias]
+            branches = !legit branches
+            graft = !legit graft
+            harvest = !legit harvest
+            publish = !legit publish
+            unpublish = !legit unpublish
+            sprout = !legit sprout
+            sync = !legit sync
+            switch = !legit switch
+            resync = !legit resync
 
 ## Legit Workflow
 
