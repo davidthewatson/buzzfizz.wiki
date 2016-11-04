@@ -51,26 +51,11 @@ I use legit to simplify my command-line workflow. You can accomplish the same wo
         [3_working_with_legit 9badea6] Add comment
         1 file changed, 2 insertions(+)
 
-0. Push the feature branch to github (the remote origin)
+0. Publish the feature branch to github (the remote origin)
 
         (buzzfizz) ✔ ~/Source/buzzfizz [3_working_with_legit L|✔]
-        15:59 $ git push
-        fatal: The current branch 3_working_with_legit has no upstream branch.
-        To push the current branch and set the remote as upstream, use
-
-            git push --set-upstream origin 3_working_with_legit
-
-        (buzzfizz) ✘-128 ~/Source/buzzfizz [3_working_with_legit L|✔]
-        15:59 $     git push --set-upstream origin 3_working_with_legit
-        Counting objects: 3, done.
-        Delta compression using up to 4 threads.
-        Compressing objects: 100% (2/2), done.
-        Writing objects: 100% (3/3), 288 bytes | 0 bytes/s, done.
-        Total 3 (delta 1), reused 0 (delta 0)
-        remote: Resolving deltas: 100% (1/1), completed with 1 local objects.
-        To github.com:davidthewatson/buzzfizz.git
-         * [new branch]      3_working_with_legit -> 3_working_with_legit
-        Branch 3_working_with_legit set up to track remote branch 3_working_with_legit from origin.
+        15:59 $ git publish
+             publishing 3_working_with_legit
 
 At this point, we've completed the feature branch and we need to create a pull request and hand off to our reviewer(s). That process can be completed entirely on github. It can also be done via git, but that is beyond the scope of this document.
 
